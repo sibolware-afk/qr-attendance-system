@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Attendance Administration</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">QR ATTENDANCE ADMIN</div>
+  <a href="index.html" style="color:white">OPEN KIOSK</a>
+</header>
+
+<main class="container">
+
+  <section class="panel" id="loginPanel">
+    <h2>Administrator Login</h2>
+    <button class="primary-btn" id="loginButton">
+      CONNECT GOOGLE ACCOUNT
+    </button>
+    <p id="loginStatus"></p>
+  </section>
+
+  <section id="adminPanel" class="hidden">
+
+    <div class="panel">
+      <h2>Register Employee</h2>
+
+      <form id="employeeForm">
+
+        <p>
+          <label>Employee ID</label>
+          <input id="employeeId" required>
+        </p>
+
+        <p>
+          <label>Full Name</label>
+          <input id="fullName" required>
+        </p>
+
+        <p>
+          <label>Department</label>
+          <input id="department" required>
+        </p>
+
+        <p>
+          <label>Employee Photo URL</label>
+          <input id="photoUrl" type="url" required>
+        </p>
+
+        <button class="primary-btn" type="submit">
+          REGISTER EMPLOYEE
+        </button>
+
+      </form>
+    </div>
+
+    <div class="panel" style="margin-top:20px">
+
+      <h2>Employee QR Directory</h2>
+
+      <button class="secondary-btn" id="refreshEmployees">
+        REFRESH EMPLOYEES
+      </button>
+
+      <button class="primary-btn" onclick="window.print()">
+        PRINT QR CODES
+      </button>
+
+      <div id="employeeList"
+           style="display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:15px;margin-top:20px">
+      </div>
+
+    </div>
+
+  </section>
+
+</main>
+
+<script src="config.js"></script>
+<script src="admin.js"></script>
+
+</body>
+</html>
