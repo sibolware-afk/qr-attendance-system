@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
           try {
 
-            await adminApi("ping");
+            await adminApi("adminPing");
 
             // The admin email is checked again by
             // registerEmployee/listEmployees on the server.
