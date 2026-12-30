@@ -300,7 +300,40 @@ footer {
   .clock {
     font-size: 15px;
   }
+.qr-card {
+  text-align: center;
+  break-inside: avoid;
+}
 
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+@media print {
+  .topbar,
+  #loginPanel,
+  #employeeForm,
+  #refreshEmployees,
+  button {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+  }
+
+  #adminPanel {
+    display: block !important;
+  }
+
+  .qr-card {
+    box-shadow: none;
+    border: 1px solid #ddd;
+  }
+}
   .panel {
     padding: 16px;
   }
