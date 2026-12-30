@@ -1,0 +1,308 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f1f5f9;
+  color: #172554;
+  font-family: Arial, sans-serif;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.topbar {
+  background: #172554;
+  color: white;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.clock {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 35px auto;
+  padding: 15px;
+}
+
+.login-card {
+  background: white;
+  max-width: 450px;
+  margin: 70px auto;
+  padding: 35px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 35px #0f172a12;
+}
+
+.login-icon {
+  font-size: 55px;
+  color: #2563eb;
+}
+
+.page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 15px;
+}
+
+.page-heading h1 {
+  margin-bottom: 5px;
+}
+
+.page-heading p {
+  color: #64748b;
+}
+
+.connection {
+  color: #15803d;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.online-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #16a34a;
+  margin-right: 5px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 20px;
+}
+
+.panel {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px #0f172a0c;
+}
+
+.panel h3 {
+  margin-top: 0;
+}
+
+#reader {
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+#reader video {
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.scan-status {
+  text-align: center;
+  color: #64748b;
+  padding: 15px;
+  font-size: 13px;
+}
+
+.camera-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 9px;
+  padding: 13px 18px;
+  font-weight: 700;
+}
+
+button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.primary-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.secondary-btn {
+  background: #e2e8f0;
+  color: #172554;
+}
+
+.success-btn {
+  background: #16a34a;
+  color: white;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.cancel-btn {
+  background: #e2e8f0;
+  color: #334155;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 55px 15px;
+  color: #94a3b8;
+}
+
+.empty-state i {
+  font-size: 60px;
+}
+
+.photo-wrapper {
+  text-align: center;
+  margin-top: 20px;
+}
+
+#employeePhoto {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 5px solid #dbeafe;
+  object-fit: cover;
+  background: #e2e8f0;
+}
+
+#employeeName {
+  text-align: center;
+  font-size: 24px;
+}
+
+#employeeDepartment,
+.employee-id {
+  text-align: center;
+  color: #64748b;
+}
+
+.verification-notice {
+  background: #eff6ff;
+  color: #1d4ed8;
+  padding: 14px;
+  border-radius: 10px;
+  margin-top: 20px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.success-icon {
+  text-align: center;
+  color: #16a34a;
+  font-size: 65px;
+}
+
+#successPanel {
+  text-align: center;
+  padding: 35px 10px;
+}
+
+.attendance-type {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #dcfce7;
+  color: #166534;
+  border-radius: 30px;
+  font-weight: 800;
+}
+
+.report-panel {
+  margin-top: 20px;
+}
+
+.report-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+  background: #f8fafc;
+  font-size: 12px;
+}
+
+.status {
+  color: #64748b;
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  color: #94a3b8;
+  padding: 30px;
+  font-size: 12px;
+}
+
+@media(max-width: 800px) {
+
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .page-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+}
+
+@media(max-width: 500px) {
+
+  .topbar {
+    padding: 15px;
+  }
+
+  .brand {
+    font-size: 15px;
+  }
+
+  .clock {
+    font-size: 15px;
+  }
+
+  .panel {
+    padding: 16px;
+  }
+
+}
